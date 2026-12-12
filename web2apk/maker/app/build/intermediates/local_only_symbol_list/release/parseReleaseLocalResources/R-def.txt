@@ -1,0 +1,30 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color accent_dark
+color bg
+color icon_background
+color surface
+color text_primary
+color text_secondary
+drawable bg_card
+drawable bg_input
+id btnGenerate
+id btnInstall
+id btnPickIcon
+id btnShare
+id etName
+id etPackage
+id etUrl
+id ivIcon
+id progress
+id tvStatus
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_foreground
+string app_name
+style AppButton
+style AppButtonSecondary
+style AppInput
+style Theme.Web2Apk
+xml file_paths

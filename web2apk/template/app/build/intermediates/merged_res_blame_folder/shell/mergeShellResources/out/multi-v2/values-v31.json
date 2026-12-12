@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.web2apk.shell.app-mergeShellResources-10:/values-v31/values-v31.xml",
+            "map": [
+                {
+                    "source": "/workspace/web2apk/template/app/src/main/res/values-v31/themes.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "9",
+                        "endColumns": "12",
+                        "endOffsets": "618"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/workspace/web2apk/maker/app/src/main/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/workspace/web2apk/maker/app/src/main/res"><file name="ic_launcher_foreground" path="/workspace/web2apk/maker/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png" qualifiers="xhdpi-v4" type="mipmap"/><file name="ic_launcher" path="/workspace/web2apk/maker/app/src/main/res/mipmap-xhdpi/ic_launcher.png" qualifiers="xhdpi-v4" type="mipmap"/><file name="ic_launcher_foreground" path="/workspace/web2apk/maker/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png" qualifiers="hdpi-v4" type="mipmap"/><file name="ic_launcher" path="/workspace/web2apk/maker/app/src/main/res/mipmap-hdpi/ic_launcher.png" qualifiers="hdpi-v4" type="mipmap"/><file name="activity_main" path="/workspace/web2apk/maker/app/src/main/res/layout/activity_main.xml" qualifiers="" type="layout"/><file name="file_paths" path="/workspace/web2apk/maker/app/src/main/res/xml/file_paths.xml" qualifiers="" type="xml"/><file name="ic_launcher_foreground" path="/workspace/web2apk/maker/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png" qualifiers="xxxhdpi-v4" type="mipmap"/><file name="ic_launcher" path="/workspace/web2apk/maker/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" qualifiers="xxxhdpi-v4" type="mipmap"/><file name="bg_card" path="/workspace/web2apk/maker/app/src/main/res/drawable/bg_card.xml" qualifiers="" type="drawable"/><file name="bg_input" path="/workspace/web2apk/maker/app/src/main/res/drawable/bg_input.xml" qualifiers="" type="drawable"/><file name="ic_launcher" path="/workspace/web2apk/maker/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" qualifiers="anydpi-v26" type="mipmap"/><file path="/workspace/web2apk/maker/app/src/main/res/values/colors.xml" qualifiers=""><color name="bg">#FF0E1220</color><color name="surface">#FF171D30</color><color name="accent">#FF4E9FFF</color><color name="accent_dark">#FF2E6FD0</color><color name="text_primary">#FFFFFFFF</color><color name="text_secondary">#FF97A3B8</color><color name="icon_background">#FF0E1220</color></file><file path="/workspace/web2apk/maker/app/src/main/res/values/themes.xml" qualifiers=""><style name="Theme.Web2Apk" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:colorPrimary">@color/accent</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_secondary</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style><style name="AppInput">
+        <item name="android:background">@drawable/bg_input</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_secondary</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:maxLines">1</item>
+    </style><style name="AppButton" parent="@android:style/Widget.Material.Button">
+        <item name="android:backgroundTint">@color/accent</item>
+        <item name="android:textColor">#FF06111F</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:minHeight">48dp</item>
+    </style><style name="AppButtonSecondary" parent="AppButton">
+        <item name="android:backgroundTint">@color/surface</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style></file><file path="/workspace/web2apk/maker/app/src/main/res/values/strings.xml" qualifiers=""><string name="app_name">网址转APK</string></file><file name="ic_launcher_foreground" path="/workspace/web2apk/maker/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png" qualifiers="xxhdpi-v4" type="mipmap"/><file name="ic_launcher" path="/workspace/web2apk/maker/app/src/main/res/mipmap-xxhdpi/ic_launcher.png" qualifiers="xxhdpi-v4" type="mipmap"/><file name="ic_launcher_foreground" path="/workspace/web2apk/maker/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png" qualifiers="mdpi-v4" type="mipmap"/><file name="ic_launcher" path="/workspace/web2apk/maker/app/src/main/res/mipmap-mdpi/ic_launcher.png" qualifiers="mdpi-v4" type="mipmap"/></source></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="release$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/workspace/web2apk/maker/app/src/release/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="release" generated-set="release$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/workspace/web2apk/maker/app/src/release/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/workspace/web2apk/maker/app/build/generated/res/resValues/release"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/workspace/web2apk/maker/app/build/generated/res/resValues/release"/></dataSet><mergedItems/></merger>

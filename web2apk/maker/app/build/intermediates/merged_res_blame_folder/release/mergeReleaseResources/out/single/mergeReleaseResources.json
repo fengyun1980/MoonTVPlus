@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.web2apk.maker.app-release-10:/xml_file_paths.xml.flat",
+        "source": "com.web2apk.maker.app-main-11:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.web2apk.maker.app-release-10:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.web2apk.maker.app-main-11:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.web2apk.maker.app-release-10:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.web2apk.maker.app-main-11:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.web2apk.maker.app-release-10:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.web2apk.maker.app-main-11:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.web2apk.maker.app-release-10:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.web2apk.maker.app-main-11:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.web2apk.maker.app-release-10:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.web2apk.maker.app-main-11:/mipmap-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.web2apk.maker.app-release-10:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.web2apk.maker.app-main-11:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.web2apk.maker.app-release-10:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "com.web2apk.maker.app-main-11:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.web2apk.maker.app-release-10:/drawable_bg_card.xml.flat",
+        "source": "com.web2apk.maker.app-main-11:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.web2apk.maker.app-release-10:/layout_activity_main.xml.flat",
+        "source": "com.web2apk.maker.app-main-11:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.web2apk.maker.app-release-10:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.web2apk.maker.app-main-11:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.web2apk.maker.app-release-10:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.web2apk.maker.app-main-11:/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.web2apk.maker.app-release-10:/drawable_bg_input.xml.flat",
+        "source": "com.web2apk.maker.app-main-11:/drawable/bg_input.xml"
+    },
+    {
+        "merged": "com.web2apk.maker.app-release-10:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.web2apk.maker.app-main-11:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.web2apk.maker.app-release-10:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "com.web2apk.maker.app-main-11:/mipmap-mdpi/ic_launcher_foreground.png"
+    }
+]

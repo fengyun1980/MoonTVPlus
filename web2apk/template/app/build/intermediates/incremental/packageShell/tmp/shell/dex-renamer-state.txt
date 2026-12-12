@@ -1,0 +1,7 @@
+#Sun Dec 13 02:18:05 CST 2026
+base.1=/workspace/web2apk/template/app/build/intermediates/global_synthetics_dex/shell/mergeShellGlobalSynthetics/classes.dex
+path.1=classes.dex
+base.0=/workspace/web2apk/template/app/build/intermediates/dex/shell/mergeDexShell/classes.dex
+renamed.1=classes2.dex
+renamed.0=classes.dex
+path.0=classes.dex

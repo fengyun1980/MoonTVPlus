@@ -1,0 +1,15 @@
+com.web2apk.shell.app-startup-runtime-1.1.1-0 /root/.gradle/caches/8.14.6/transforms/3fb9a98d3aefc5e5bd575d683f2d8dfa/transformed/startup-runtime-1.1.1/res
+com.web2apk.shell.app-core-runtime-2.2.0-1 /root/.gradle/caches/8.14.6/transforms/83a9c0a14dc729687cb0c5c04ed0af55/transformed/core-runtime-2.2.0/res
+com.web2apk.shell.app-profileinstaller-1.3.0-2 /root/.gradle/caches/8.14.6/transforms/a3d9725c93345e8bfa1905958445e0ec/transformed/profileinstaller-1.3.0/res
+com.web2apk.shell.app-annotation-experimental-1.4.0-3 /root/.gradle/caches/8.14.6/transforms/c2071dd10d0dd3da08357e37dad81a2d/transformed/annotation-experimental-1.4.0/res
+com.web2apk.shell.app-webkit-1.11.0-4 /root/.gradle/caches/8.14.6/transforms/c7e6b3ef9df79ee8cf13b0829ee86384/transformed/webkit-1.11.0/res
+com.web2apk.shell.app-lifecycle-runtime-2.6.2-5 /root/.gradle/caches/8.14.6/transforms/e94c92eef4eaf7dfed3e658c4465bcdd/transformed/lifecycle-runtime-2.6.2/res
+com.web2apk.shell.app-swiperefreshlayout-1.1.0-6 /root/.gradle/caches/8.14.6/transforms/eb09e9a9d693cd7dfd2650ab23fb0633/transformed/swiperefreshlayout-1.1.0/res
+com.web2apk.shell.app-core-1.13.1-7 /root/.gradle/caches/8.14.6/transforms/fe4e38fdb1b0965dcf611053e8ff626c/transformed/core-1.13.1/res
+com.web2apk.shell.app-pngs-8 /workspace/web2apk/template/app/build/generated/res/pngs/shell
+com.web2apk.shell.app-resValues-9 /workspace/web2apk/template/app/build/generated/res/resValues/shell
+com.web2apk.shell.app-packageShellResources-10 /workspace/web2apk/template/app/build/intermediates/incremental/shell/packageShellResources/merged.dir
+com.web2apk.shell.app-packageShellResources-11 /workspace/web2apk/template/app/build/intermediates/incremental/shell/packageShellResources/stripped.dir
+com.web2apk.shell.app-shell-12 /workspace/web2apk/template/app/build/intermediates/merged_res/shell/mergeShellResources
+com.web2apk.shell.app-main-13 /workspace/web2apk/template/app/src/main/res
+com.web2apk.shell.app-shell-14 /workspace/web2apk/template/app/src/shell/res
