@@ -1,55 +1,75 @@
 [
     {
-        "merged": "com.web2apk.shell.app-shell-12:/mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "com.web2apk.shell.app-main-13:/mipmap-anydpi-v26/ic_launcher.xml"
+        "merged": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-shell-12:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-main-13:/mipmap-mdpi/ic_launcher.png"
     },
     {
         "merged": "com.web2apk.shell.app-shell-12:/mipmap-mdpi_ic_launcher_foreground.png.flat",
         "source": "com.web2apk.shell.app-main-13:/mipmap-mdpi/ic_launcher_foreground.png"
     },
     {
+        "merged": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-shell-12:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-main-13:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
         "merged": "com.web2apk.shell.app-shell-12:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
         "source": "com.web2apk.shell.app-main-13:/mipmap-xhdpi/ic_launcher_foreground.png"
     },
     {
-        "merged": "com.web2apk.shell.app-shell-12:/mipmap-xxxhdpi_ic_launcher.png.flat",
-        "source": "com.web2apk.shell.app-main-13:/mipmap-xxxhdpi/ic_launcher.png"
+        "merged": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-shell-12:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-main-13:/mipmap-xxhdpi/ic_launcher.png"
     },
     {
-        "merged": "com.web2apk.shell.app-shell-12:/drawable-nodpi_splash_logo.png.flat",
-        "source": "com.web2apk.shell.app-main-13:/drawable-nodpi/splash_logo.png"
+        "merged": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-shell-12:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-main-13:/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-shell-12:/xml_network_security_config.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-main-13:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-shell-12:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-main-13:/mipmap-xhdpi/ic_launcher.png"
     },
     {
         "merged": "com.web2apk.shell.app-shell-12:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
         "source": "com.web2apk.shell.app-main-13:/mipmap-xxxhdpi/ic_launcher_foreground.png"
     },
     {
-        "merged": "com.web2apk.shell.app-shell-12:/xml_network_security_config.xml.flat",
-        "source": "com.web2apk.shell.app-main-13:/xml/network_security_config.xml"
+        "merged": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-shell-12:/drawable-nodpi_splash_logo.png.flat",
+        "source": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-main-13:/drawable-nodpi/splash_logo.png"
     },
     {
-        "merged": "com.web2apk.shell.app-shell-12:/mipmap-hdpi_ic_launcher.png.flat",
-        "source": "com.web2apk.shell.app-main-13:/mipmap-hdpi/ic_launcher.png"
+        "merged": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-shell-12:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-main-13:/mipmap-anydpi-v26/ic_launcher.xml"
     },
     {
-        "merged": "com.web2apk.shell.app-shell-12:/mipmap-xxhdpi_ic_launcher.png.flat",
-        "source": "com.web2apk.shell.app-main-13:/mipmap-xxhdpi/ic_launcher.png"
+        "merged": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-shell-12:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-main-13:/mipmap-xxhdpi/ic_launcher_foreground.png"
     },
     {
-        "merged": "com.web2apk.shell.app-shell-12:/drawable_splash_background.xml.flat",
-        "source": "com.web2apk.shell.app-main-13:/drawable/splash_background.xml"
+        "merged": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-shell-12:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-main-13:/mipmap-xxxhdpi/ic_launcher_foreground.png"
     },
     {
-        "merged": "com.web2apk.shell.app-shell-12:/mipmap-mdpi_ic_launcher.png.flat",
-        "source": "com.web2apk.shell.app-main-13:/mipmap-mdpi/ic_launcher.png"
+        "merged": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-shell-12:/drawable_splash_background.xml.flat",
+        "source": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-main-13:/drawable/splash_background.xml"
+    },
+    {
+        "merged": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-shell-12:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-main-13:/mipmap-hdpi/ic_launcher.png"
     },
     {
         "merged": "com.web2apk.shell.app-shell-12:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
         "source": "com.web2apk.shell.app-main-13:/mipmap-xxhdpi/ic_launcher_foreground.png"
     },
     {
-        "merged": "com.web2apk.shell.app-shell-12:/mipmap-xhdpi_ic_launcher.png.flat",
-        "source": "com.web2apk.shell.app-main-13:/mipmap-xhdpi/ic_launcher.png"
+        "merged": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-shell-12:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-main-13:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-shell-12:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "/root/.gradle/daemon/8.14.6/com.web2apk.shell.app-main-13:/mipmap-xxxhdpi/ic_launcher.png"
     },
     {
         "merged": "com.web2apk.shell.app-shell-12:/mipmap-hdpi_ic_launcher_foreground.png.flat",
